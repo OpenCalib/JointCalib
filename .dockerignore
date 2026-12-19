@@ -1,0 +1,7 @@
+build/
+bin/
+lib/
+tool/LidarCircleDetect/build/
+tool/LidarCircleDetect/bin/
+tool/LidarCircleDetect/lib/
+.git
